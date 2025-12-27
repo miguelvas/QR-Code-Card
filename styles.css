@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+   font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+h4{
+    font-size: 1.3rem;
+}
+
+p {
+  color: hsl(220, 15%, 55%);
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
